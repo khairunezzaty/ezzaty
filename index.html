@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Productivity Hub</h1>
+    </header>
+
+    <main class="dashboard">
+        <!-- Section 1: Pomodoro Timer -->
+        <section class="card pomodoro-section">
+            <h2>Pomodoro Timer</h2>
+            <div class="timer-display" id="timer-display">25:00</div>
+            <div class="controls">
+                <button onclick="startTimer()">Start</button>
+                <button onclick="pauseTimer()">Pause</button>
+                <button onclick="resetTimer()">Reset</button>
+            </div>
+            <div class="modes">
+                <button onclick="setMode(25)">Work (25m)</button>
+                <button onclick="setMode(5)">Short Break (5m)</button>
+            </div>
+            <img src="https://i.pinimg.com/originals/77/5e/86/775e862f66277d22dca80223cb9f66c9.gif" alt="Animated sticker of a playful white cat with peach-colored patches sticking out its pink tongue." class="cat-sticker3">
+        </section>
+
+        <!-- Section 2: Tasks & Quick Notes -->
+        <section class="card tasks-notes-section">
+            <h2>Tasks</h2>
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="Add a new task...">
+                <button onclick="addTask()">Add</button>
+            </div>
+            <ul id="task-list"></ul>
+            </div>
+            <hr>
+
+            <h2>Quick Notes</h2>
+            <textarea id="quick-notes" placeholder="Type your notes here... (Auto-saves)"></textarea>
+            <img src="https://i.pinimg.com/originals/ba/1e/af/ba1eaff5d224d297c52fb786eeeff900.gif" alt="Animated sticker of a playful white cat with peach-colored patches sticking out its pink tongue." class="cat-sticker2
+    ">
+        </section>
+
+        <!-- Section 3: Calculator -->
+        <section class="card calculator-section">
+            <h2>Calculator</h2>
+            <input type="text" id="calc-display" disabled>
+            <div class="calc-grid">
+                <button onclick="clearCalc()" class="span-two">C</button>
+                <button onclick="deleteLast()">DEL</button>
+                <button onclick="appendCalc('/')">÷</button>
+
+                <button onclick="appendCalc('7')">7</button>
+                <button onclick="appendCalc('8')">8</button>
+                <button onclick="appendCalc('9')">9</button>
+                <button onclick="appendCalc('*')">×</button>
+
+                <button onclick="appendCalc('4')">4</button>
+                <button onclick="appendCalc('5')">5</button>
+                <button onclick="appendCalc('6')">6</button>
+                <button onclick="appendCalc('-')">−</button>
+
+                <button onclick="appendCalc('1')">1</button>
+                <button onclick="appendCalc('2')">2</button>
+                <button onclick="appendCalc('3')">3</button>
+                <button onclick="appendCalc('+')">+</button>
+
+                <button onclick="appendCalc('0')" class="span-two">0</button>
+                <button onclick="appendCalc('.')">.</button>
+                <button onclick="calculateResult()" class="equals">=</button>
+                <img src="https://gifdb.com/images/thumbnail/cute-so-cute-sticker-m3o9tj5yh1v8moo9.gif" alt="Animated sticker of a playful white cat with peach-colored patches sticking out its pink tongue." class="cat-sticker">
+             </section>
+            <section class="card date">
+                <h2>Date and time:</h2>
+                <p id="date"></p>
+                <p id="time"></p>
+                <p id="Reminder"></p>
+            </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
