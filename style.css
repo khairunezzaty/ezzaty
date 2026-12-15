@@ -1,0 +1,307 @@
+/* Import a cute rounded font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+}
+
+body {
+    background-color: #fff5f7; /* Soft pastel pink background */
+    background-image: radial-gradient(#ffc2d1 1.5px, transparent 1.5px);
+    background-size: 24px 24px; /* Subtle polka-dot pattern */
+    color: #5e4b56;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #ff758f;
+    text-shadow: 2px 2px 0px #ffe5ec;
+    letter-spacing: 0.5px;
+    background-color: #d6ecfa;
+    padding: 10px 28px;            /* Space between the text and the blue edge */
+     border-radius: 50px;           /* Smooth pill-shaped corners (or use 16px for softer squares) */
+      border: 2px solid #ffffff;     /* Optional: cute white outline to match your cards */
+     box-shadow: 0 4px 12px rgba(173, 216, 230, 0.35);
+
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 24px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 24px; /* Extra rounded corners */
+    border: 3px solid #ffe5ec;
+    box-shadow: 0 8px 20px rgba(255, 117, 143, 0.12);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+h2 {
+    margin-bottom: 16px;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #ff8fa3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Cute decorative icons before headings */
+.pomodoro-section h2::before { content: "🍅";}
+.tasks-notes-section h2:first-of-type::before { content: "📝";}
+.tasks-notes-section h2:last-of-type::before { content: "💌"; }
+.calculator-section h2::before { content: "🧮"; }
+.date h2::before { content: "🧸"; }
+
+/* --- Pomodoro Styles --- */
+.timer-display {
+    font-size: 4.2rem;
+    font-weight: 800;
+    text-align: center;
+    margin: 18px 0;
+    color: #ff758f;
+    background: #fff0f3;
+    padding: 15px;
+    border-radius: 20px;
+    border: 2px dashed #ffb3c6;
+}
+
+.controls, .modes {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 50px; /* Pill-shaped buttons */
+    background-color: #ff8fa3;
+    color: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 700;
+    box-shadow: 0 4px 0 #ff758f; /* Cute 3D button press effect */
+    transition: all 0.15s ease;
+}
+
+button:hover {
+    background-color: #ff758f;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #ff758f;
+}
+
+.modes button {
+    background-color: #bde0fe; /* Pastel baby blue */
+    color: #3a5a78;
+    box-shadow: 0 4px 0 #a2d2ff;
+}
+
+.modes button:hover {
+    background-color: #a2d2ff;
+}
+
+/* --- Tasks & Notes Styles --- */
+.input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px 15px;
+    border: 2px solid #ffc2d1;
+    border-radius: 50px;
+    outline: none;
+    color: #5e4b56;
+    font-size: 0.95rem;
+}
+
+input[type="text"]:focus {
+    border-color: #ff8fa3;
+    background-color: #fffafb;
+}
+
+#task-list {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+#task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    background: #fff8fa;
+    border-radius: 14px;
+    border: 1px solid #ffe5ec;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background 0.2s;
+}
+
+#task-list li:hover {
+    background: #ffe5ec;
+}
+
+#task-list li.completed span {
+    text-decoration: line-through;
+    color: #b8a3ae;
+}
+
+.delete-btn {
+    background-color: #ffc2d1;
+    color: #800f2f;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    box-shadow: 0 2px 0 #ff8fa3;
+}
+
+hr {
+    border: 0;
+    border-top: 2px dashed #ffe5ec;
+    margin: 18px 0;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 14px;
+    border: 2px solid #ffc2d1;
+    border-radius: 18px;
+    resize: vertical;
+    outline: none;
+    color: #5e4b56;
+    background-color: #fffafb;
+    font-size: 0.95rem;
+}
+
+textarea:focus {
+    border-color: #ff8fa3;
+}
+
+/* --- Calculator Styles --- */
+#calc-display {
+    width: 100%;
+    height: 56px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    text-align: right;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border: 2px solid #cdb4db; /* Pastel lavender border */
+    border-radius: 18px;
+    background: #f8f4fc;
+    color: #5e4b56;
+}
+
+.calc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.calc-grid button {
+    padding: 14px;
+    font-size: 1.15rem;
+    border-radius: 16px;
+    background-color: #e6f5ff;
+    color: #ffc2e2;
+    box-shadow: 0 4px 0 #ebc7dd;
+}
+
+.calc-grid button:hover {
+    background-color: #e9d5ff;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+.calc-grid button.equals {
+    background-color: #f9ddfb; /* Pastel mint green */
+    color: #2b6cb0;
+    box-shadow: 0 4px 0 #e9b8e0;
+}
+
+.calc-grid button.equals:hover {
+    background-color: #efd1dc;
+}
+.cat-sticker {
+    display: block;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin: 0 auto 10px;
+    border-radius: 16px;
+}
+.cat-sticker2 {
+    display: block;
+    width: 293px;
+    height:200px;
+    object-fit: cover;
+    margin: 12px auto 0;
+    border-radius: 16px;
+}   
+.cat-sticker3 {
+    display: block;
+    width: 250px;
+    height: 210PX;
+    object-fit: cover;
+    margin: 0 auto 10px;
+    border-radius: 16px;
+}
+.date{
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    padding: 10px 40px;
+    color: #5e4b56;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+}
+
+.date h2 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.date p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+#Reminder{
+    display: block;
+    color: #ffc3db;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+}
